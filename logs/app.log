@@ -1,0 +1,546 @@
+[2025-08-26T19:49:26.496Z] INFO: 🚀 Starting bot...
+[2025-08-26T19:51:56.162Z] INFO: ✅ Bot is running!
+[2025-08-26T19:52:01.448Z] INFO: 🚀 Starting bot...
+[2025-08-26T19:52:12.067Z] ERROR: Start handler error: userService.registerUser is not a function
+[2025-08-26T19:52:36.932Z] INFO: ✅ Bot is running!
+[2025-08-26T19:52:44.145Z] INFO: 🚀 Starting bot...
+[2025-08-26T19:52:46.085Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T19:52:46.293Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T19:52:57.158Z] ERROR: Callback handler error: handleSearchType is not defined
+[2025-08-26T19:53:00.547Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T19:53:16.932Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T19:53:59.597Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T19:53:59.607Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T19:53:59.766Z] INFO: User started bot: 7450319175 - MRX
+[2025-08-26T19:54:03.334Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T19:54:07.519Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T19:54:11.158Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T19:58:31.451Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T19:58:31.723Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:01:22.050Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:22.056Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:01:22.205Z] INFO: User started bot: 1404006656 - A b b o s j o n
+[2025-08-26T20:01:24.511Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:26.411Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:28.569Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:39.332Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:42.712Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:44.330Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:44.335Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:01:45.493Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:46.691Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:48.158Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:49.073Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:51.602Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:52.799Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:54.038Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:01:59.578Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:03:01.551Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:03:01.808Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:03:21.686Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:03:21.902Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:05:23.686Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:05:24.496Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-26T20:05:30.266Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:05:30.518Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:05:44.527Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:05:51.282Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:06:21.567Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:06:42.965Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:10:10.066Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:10:13.254Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:10:13.266Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:10:25.205Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:10:25.207Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:10:43.648Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:11:44.114Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:11:58.402Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:11:59.613Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:11:59.619Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:11:59.861Z] INFO: User started bot: 1404006656 - A b b o s j o n
+[2025-08-26T20:15:33.979Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:15:56.269Z] INFO: ✅ Bot is running!
+[2025-08-26T20:15:58.251Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:16:01.940Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:16:11.997Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:18:07.701Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:18:14.540Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:18:22.182Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:18:26.788Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:18:41.223Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:18:47.926Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:19:04.293Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:19:22.965Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:19:25.351Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:19:29.723Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:19:44.483Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:20:08.537Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:20:16.727Z] ERROR: Callback handler error: handleMovieStats is not defined
+[2025-08-26T20:20:18.884Z] ERROR: Callback handler error: handleMovieStats is not defined
+[2025-08-26T20:20:34.312Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:20:48.188Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:20:50.798Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:20:53.746Z] ERROR: Callback handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 140
+[2025-08-26T20:21:05.069Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:21:13.264Z] INFO: ✅ Bot is running!
+[2025-08-26T20:22:27.199Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:22:28.161Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:22:28.396Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:22:50.557Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:22:54.374Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:23:05.252Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:23:29.316Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:23:34.897Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:25:46.458Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:26:30.608Z] INFO: ✅ Bot is running!
+[2025-08-26T20:34:19.048Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:34:19.978Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:34:29.745Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:34:47.567Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:35:01.238Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:35:09.819Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:35:18.906Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:35:18.913Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:35:26.726Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:35:26.732Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:35:33.023Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:35:40.498Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:37:01.945Z] INFO: ✅ Bot is running!
+[2025-08-26T20:37:05.387Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:37:07.659Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:37:19.424Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:37:22.857Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:37:22.872Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T20:37:25.700Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:37:26.938Z] ERROR: Error getting inactive users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T20:37:28.592Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:37:45.144Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:37:56.318Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:38:14.336Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:38:24.917Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:39:28.090Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:39:35.387Z] ERROR: Movies by year error: movieService.getMoviesByYear is not a function
+[2025-08-26T20:39:37.634Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:39:40.093Z] ERROR: Genre management error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:39:47.143Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:39:56.626Z] ERROR: Callback handler error: handleUserAnalytics is not defined
+[2025-08-26T20:39:58.260Z] ERROR: Callback handler error: handleMovieAnalytics is not defined
+[2025-08-26T20:40:00.266Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:40:05.053Z] ERROR: Callback handler error: handleSecurityLogs is not defined
+[2025-08-26T20:40:07.211Z] ERROR: Callback handler error: handleSecurityLogs is not defined
+[2025-08-26T20:40:57.686Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:41:02.519Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:41:02.522Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:41:05.557Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:41:05.560Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:41:36.257Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:41:57.393Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:42:02.502Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:42:02.723Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:42:17.551Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:42:57.536Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:42:58.217Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-26T20:43:08.396Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:43:12.843Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:43:21.075Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:43:21.079Z] ERROR: Error getting recipients: for SELECT DISTINCT, ORDER BY expressions must appear in select list
+[2025-08-26T20:43:21.436Z] INFO: Broadcast session started by admin 6987017088 for all (0 recipients)
+[2025-08-26T20:43:37.736Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:43:37.737Z] ERROR: Error getting recipients: for SELECT DISTINCT, ORDER BY expressions must appear in select list
+[2025-08-26T20:43:38.038Z] INFO: Broadcast completed by admin 6987017088: undefined/undefined sent
+[2025-08-26T20:44:21.580Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:44:24.627Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:44:24.633Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T20:44:28.741Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:44:31.363Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:44:34.359Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:44:34.360Z] ERROR: Error getting recipients: for SELECT DISTINCT, ORDER BY expressions must appear in select list
+[2025-08-26T20:44:34.617Z] INFO: Broadcast session started by admin 6987017088 for all (0 recipients)
+[2025-08-26T20:44:40.681Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:44:40.682Z] ERROR: Error getting recipients: for SELECT DISTINCT, ORDER BY expressions must appear in select list
+[2025-08-26T20:44:41.018Z] INFO: Broadcast completed by admin 6987017088: undefined/undefined sent
+[2025-08-26T20:44:57.323Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:44:57.327Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:44:57.518Z] INFO: User started bot: 7450319175 - MRX
+[2025-08-26T20:45:07.528Z] INFO: ✅ Bot is running!
+[2025-08-26T20:45:16.080Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:45:16.838Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:45:16.849Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:45:17.020Z] INFO: User started bot: 7450319175 - MRX
+[2025-08-26T20:45:25.784Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:45:30.369Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:45:33.913Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:45:34.083Z] INFO: Broadcast session started by admin 6987017088 for all (3 recipients)
+[2025-08-26T20:45:41.131Z] WARN: Failed to send message to user 1404006656:
+[2025-08-26T20:45:41.131Z] WARN: Failed to send message to user 7450319175:
+[2025-08-26T20:45:41.131Z] WARN: Failed to send message to user 6987017088:
+[2025-08-26T20:45:41.136Z] INFO: Broadcast failed users:
+[2025-08-26T20:45:41.425Z] INFO: Broadcast completed by admin 6987017088: 0/3 sent
+[2025-08-26T20:45:55.843Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:45:55.848Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:45:56.032Z] INFO: User started bot: 7450319175 - MRX
+[2025-08-26T20:46:03.092Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:46:07.807Z] WARN: Channel ID not properly configured, skipping channel check
+[2025-08-26T20:46:50.824Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:46:54.729Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:47:00.074Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:47:03.972Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T20:47:05.678Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:47:05.681Z] ERROR: Error getting inactive users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T20:47:07.182Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:47:08.707Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:48:03.673Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:49:46.810Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:50:34.035Z] INFO: ✅ Bot is running!
+[2025-08-26T20:50:43.025Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:51:04.484Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:51:06.640Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:51:06.838Z] INFO: Broadcast session started by admin 6987017088 for all (3 recipients)
+[2025-08-26T20:51:12.436Z] INFO: Broadcast completed by admin 6987017088: 3/3 sent
+[2025-08-26T20:51:33.580Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:51:52.229Z] ERROR: Middleware error:
+[2025-08-26T20:52:02.431Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:52:06.800Z] WARN: Unknown callback query: admin_warnings
+[2025-08-26T20:52:08.485Z] WARN: Unknown callback query: admin_security_report
+[2025-08-26T20:52:13.401Z] WARN: Unknown callback query: admin_suspicious_activity
+[2025-08-26T20:52:14.549Z] WARN: Unknown callback query: admin_spam_protection
+[2025-08-26T20:52:17.716Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:52:18.486Z] WARN: Unknown callback query: admin_main
+[2025-08-26T20:52:20.226Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:52:28.969Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T20:52:41.113Z] WARN: Unknown callback query: admin_ui_settings
+[2025-08-26T20:52:42.170Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T20:52:54.131Z] WARN: Unknown callback query: admin_spam_protection
+[2025-08-26T20:52:56.904Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:52:58.502Z] WARN: Unknown callback query: admin_security_report
+[2025-08-26T20:53:00.040Z] WARN: Unknown callback query: admin_permissions
+[2025-08-26T20:53:00.922Z] WARN: Unknown callback query: admin_warnings
+[2025-08-26T20:53:03.449Z] WARN: Unknown callback query: admin_warnings
+[2025-08-26T20:53:07.033Z] WARN: Unknown callback query: admin_main
+[2025-08-26T20:53:08.680Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:53:11.650Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:53:15.246Z] WARN: Unknown callback query: admin_search_analytics
+[2025-08-26T20:53:19.295Z] WARN: Unknown callback query: admin_rating_analytics
+[2025-08-26T20:53:23.245Z] WARN: Unknown callback query: admin_user_behavior
+[2025-08-26T20:53:25.277Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:53:29.855Z] WARN: Unknown callback query: admin_restart
+[2025-08-26T20:53:30.845Z] WARN: Unknown callback query: admin_performance
+[2025-08-26T20:53:31.930Z] WARN: Unknown callback query: admin_system_check
+[2025-08-26T20:53:32.889Z] WARN: Unknown callback query: admin_cleanup
+[2025-08-26T20:53:34.017Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:53:34.022Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:53:35.349Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:53:35.356Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:53:35.565Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:53:36.108Z] WARN: Unknown callback query: admin_debug
+[2025-08-26T20:53:37.682Z] WARN: Unknown callback query: admin_logs
+[2025-08-26T20:53:45.549Z] WARN: Unknown callback query: admin_main
+[2025-08-26T20:54:03.729Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:56:06.906Z] INFO: ✅ Bot is running!
+[2025-08-26T20:56:36.472Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:56:48.550Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:56:52.563Z] WARN: Unknown callback query: admin_cleanup
+[2025-08-26T20:56:54.443Z] WARN: Unknown callback query: admin_debug
+[2025-08-26T20:56:55.867Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:56:55.875Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:56:57.769Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:56:57.774Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T20:56:59.117Z] WARN: Unknown callback query: admin_logs
+[2025-08-26T20:57:01.016Z] WARN: Unknown callback query: admin_restart
+[2025-08-26T20:57:02.612Z] WARN: Unknown callback query: admin_performance
+[2025-08-26T20:57:03.970Z] WARN: Unknown callback query: admin_main
+[2025-08-26T20:57:07.042Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:57:10.791Z] WARN: Unknown callback query: admin_top_metrics
+[2025-08-26T20:57:14.458Z] WARN: Unknown callback query: admin_user_behavior
+[2025-08-26T20:58:17.300Z] INFO: ✅ Bot is running!
+[2025-08-26T20:59:06.080Z] INFO: 🚀 Starting bot...
+[2025-08-26T20:59:15.957Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T20:59:22.984Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T20:59:24.838Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T20:59:26.370Z] WARN: Unknown callback query: admin_ui_settings
+[2025-08-26T20:59:29.501Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T20:59:31.581Z] WARN: Unknown callback query: admin_security_settings
+[2025-08-26T20:59:46.553Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T20:59:48.223Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T20:59:51.279Z] ERROR: Callback handler error: adminExtended.handleWarnings is not a function
+[2025-08-26T20:59:53.082Z] ERROR: Callback handler error: adminExtended.handlePermissions is not a function
+[2025-08-26T21:00:19.745Z] WARN: Unknown callback query: admin_restore
+[2025-08-26T21:00:21.605Z] WARN: Unknown callback query: admin_stats_settings
+[2025-08-26T21:00:23.411Z] WARN: Unknown callback query: admin_ui_settings
+[2025-08-26T21:00:26.714Z] WARN: Unknown callback query: admin_security_settings
+[2025-08-26T21:00:28.370Z] WARN: Unknown callback query: admin_backup
+[2025-08-26T21:00:56.346Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:00:56.350Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-26T21:01:06.850Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:01:06.996Z] ERROR: Callback handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 140
+[2025-08-26T21:01:09.357Z] ERROR: Callback handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 140
+[2025-08-26T21:01:19.019Z] ERROR: Error getting search stats: division by zero
+[2025-08-26T21:01:24.934Z] ERROR: Callback handler error: adminExtended.handlePermissions is not a function
+[2025-08-26T21:01:26.543Z] ERROR: Callback handler error: adminExtended.handleSecurityReport is not a function
+[2025-08-26T21:01:27.987Z] ERROR: Callback handler error: adminExtended.handleSuspiciousActivity is not a function
+[2025-08-26T21:01:42.233Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:01:42.236Z] ERROR: Error getting database status: column "tablename" does not exist
+[2025-08-26T21:01:55.987Z] WARN: Unknown callback query: admin_cleanup
+[2025-08-26T21:01:58.192Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T21:03:08.959Z] WARN: Unknown callback query: admin_cleanup
+[2025-08-26T21:03:10.938Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:03:13.882Z] WARN: Unknown callback query: admin_debug
+[2025-08-26T21:03:21.214Z] ERROR: Callback handler error: adminExtended.handleUserBehavior is not a function
+[2025-08-26T21:05:51.604Z] INFO: ✅ Bot is running!
+[2025-08-26T21:10:09.354Z] INFO: 🚀 Starting bot...
+[2025-08-26T21:10:19.674Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:10:36.142Z] ERROR: Callback handler error: adminExtended.handleAdminSettingsMenu is not a function
+[2025-08-26T21:10:54.873Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-26T21:11:20.674Z] WARN: Unknown callback query: admin_debug
+[2025-08-26T21:11:22.298Z] WARN: Unknown callback query: admin_cleanup
+[2025-08-26T21:11:25.552Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:11:55.319Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:12:05.527Z] INFO: Broadcast session started by admin 6987017088 for all (3 recipients)
+[2025-08-26T21:12:22.282Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:12:23.263Z] INFO: Broadcast completed by admin 6987017088: 3/3 sent
+[2025-08-26T21:18:19.137Z] INFO: ✅ Bot is running!
+[2025-08-26T21:18:27.922Z] INFO: 🚀 Starting bot...
+[2025-08-26T21:18:43.149Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:18:55.049Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:18:55.051Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:18:55.052Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:20:03.919Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:20:25.661Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:20:27.839Z] ERROR: Rating analytics error: adminStatsService.getRatingStats is not a function
+[2025-08-26T21:20:29.573Z] ERROR: Error getting search stats: division by zero
+[2025-08-26T21:20:31.576Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:20:51.307Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:20:52.843Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:20:53.945Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:32:24.870Z] INFO: 🚀 Starting bot...
+[2025-08-26T21:32:24.920Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:32:25.623Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-26T21:32:34.168Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:32:38.459Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:33:04.508Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:33:09.633Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:33:40.501Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:35:50.709Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:35:50.716Z] INFO: Channel added: Donat (@stars_donation)
+[2025-08-26T21:35:50.851Z] ERROR: Add channel error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 126
+[2025-08-26T21:36:17.371Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:36:17.376Z] ERROR: Error adding channel: duplicate key value violates unique constraint "channels_channel_id_key"
+[2025-08-26T21:36:51.420Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:37:05.854Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:37:13.160Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:37:26.365Z] INFO: 🚀 Starting bot...
+[2025-08-26T21:37:26.415Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-26T21:37:27.121Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-26T21:37:30.614Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:37:34.026Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-26T21:37:38.926Z] WARN: Unknown callback query: admin_restore_settings
+[2025-08-26T21:37:41.253Z] WARN: Unknown callback query: admin_restore_settings
+[2025-08-26T21:38:02.620Z] ERROR: Middleware error:
+[2025-08-26T21:38:17.430Z] ERROR: Middleware error:
+[2025-08-26T21:38:23.825Z] ERROR: Middleware error:
+[2025-08-26T21:38:30.587Z] WARN: Unknown callback query: admin_panel
+[2025-08-26T21:38:32.642Z] WARN: Unknown callback query: admin_panel
+[2025-08-26T21:38:35.808Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-26T21:38:57.450Z] WARN: Unknown callback query: admin_panel
+[2025-08-27T18:56:52.600Z] INFO: 🚀 Starting bot...
+[2025-08-27T18:56:52.685Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T18:56:53.694Z] INFO: User started bot: 6099487932 - Aziz
+[2025-08-27T18:56:54.059Z] ERROR: Start handler error: 403: Forbidden: bot was blocked by the user
+[2025-08-27T18:56:54.382Z] ERROR: Middleware error:
+[2025-08-27T18:56:54.673Z] ERROR: Failed to send error message: 403: Forbidden: bot was blocked by the user
+[2025-08-27T18:57:20.155Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T18:57:25.023Z] WARN: Unknown callback query: admin_panel
+[2025-08-27T18:57:32.184Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T18:57:35.010Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T18:57:35.031Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-27T18:57:46.387Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T18:57:46.556Z] INFO: Broadcast session started by admin 6987017088 for all (3 recipients)
+[2025-08-27T18:57:58.518Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T18:57:59.610Z] INFO: Broadcast completed by admin 6987017088: 3/3 sent
+[2025-08-27T19:16:43.071Z] INFO: 🚀 Starting bot...
+[2025-08-27T19:16:43.162Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:17:08.929Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:18:09.807Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:19:14.197Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:19:34.970Z] ERROR: Middleware error:
+[2025-08-27T19:20:00.366Z] INFO: User started bot: 7450319175 - MRX
+[2025-08-27T19:20:04.319Z] ERROR: Callback handler error: handleSearchType is not defined
+[2025-08-27T19:20:06.157Z] ERROR: Callback handler error: handleSearchType is not defined
+[2025-08-27T19:21:42.337Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:21:58.420Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:22:24.244Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:24:37.099Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:25:03.271Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:25:06.387Z] ERROR: Callback handler error: handleSearchType is not defined
+[2025-08-27T19:27:03.547Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:29:47.336Z] INFO: 🚀 Starting bot...
+[2025-08-27T19:29:47.442Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:29:48.181Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-27T19:30:05.831Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 225
+[2025-08-27T19:30:08.943Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 225
+[2025-08-27T19:30:50.528Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 225
+[2025-08-27T19:30:52.182Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 225
+[2025-08-27T19:31:03.414Z] INFO: ✅ Bot is running!
+[2025-08-27T19:31:10.940Z] INFO: 🚀 Starting bot...
+[2025-08-27T19:31:11.044Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:31:12.959Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 223
+[2025-08-27T19:31:25.947Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 223
+[2025-08-27T19:31:28.636Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 223
+[2025-08-27T19:31:52.679Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 223
+[2025-08-27T19:32:29.213Z] ERROR: Start handler error: 400: Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 223
+[2025-08-27T19:33:02.458Z] INFO: ✅ Bot is running!
+[2025-08-27T19:33:38.275Z] INFO: 🚀 Starting bot...
+[2025-08-27T19:33:38.383Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:33:39.442Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:33:51.774Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:34:06.906Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:34:23.881Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:34:25.420Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:35:03.476Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-27T19:36:55.968Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:36:59.268Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:37:09.609Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:37:22.714Z] ERROR: Error getting search stats: division by zero
+[2025-08-27T19:37:25.496Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:37:25.517Z] ERROR: Error getting search stats: division by zero
+[2025-08-27T19:37:35.378Z] INFO: 🚀 Starting bot...
+[2025-08-27T19:37:35.489Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:37:36.463Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-27T19:38:02.657Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:38:35.923Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-27T19:38:38.481Z] WARN: Unknown callback query: admin_panel
+[2025-08-27T19:38:44.443Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:39:11.659Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:39:12.693Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:39:40.741Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-27T19:40:09.015Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:43:30.423Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:45:03.720Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:45:16.816Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:45:19.581Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-27T19:45:21.732Z] ERROR: Callback handler error: handleChannelSettings is not defined
+[2025-08-27T19:45:42.211Z] WARN: Unknown callback query: admin_restore_settings
+[2025-08-27T19:45:46.000Z] WARN: Unknown callback query: admin_panel
+[2025-08-27T19:45:48.047Z] WARN: Unknown callback query: admin_panel
+[2025-08-27T19:48:01.780Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:48:03.419Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:48:07.247Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-27T19:48:16.839Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-27T19:49:09.681Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T03:58:09.778Z] INFO: 🚀 Starting bot...
+[2025-08-28T03:58:09.891Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T03:58:10.297Z] ERROR: ❌ Failed to start bot request to https://api.telegram.org/bot6052690288:[REDACTED]/getMe failed, reason: 
+[2025-08-28T04:19:04.442Z] INFO: 🚀 Starting bot...
+[2025-08-28T04:19:04.558Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T04:19:06.143Z] ERROR: Start handler error: request to https://api.telegram.org/bot6052690288:[REDACTED]/sendPhoto failed, reason: 
+[2025-08-28T04:19:06.152Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T04:19:27.640Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T05:15:09.615Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T05:16:21.372Z] INFO: User started bot: 1500754703 - Shohijahon Musinkulov
+[2025-08-28T05:16:36.044Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T05:18:01.136Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T05:18:18.558Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T05:19:04.135Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T05:19:08.909Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T05:28:32.533Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T05:28:32.929Z] INFO: Broadcast session started by admin 6987017088 for new (3 recipients)
+[2025-08-28T05:28:50.761Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T05:29:02.049Z] INFO: Broadcast completed by admin 6987017088: 3/3 sent
+[2025-08-28T05:30:23.141Z] INFO: ✅ Bot is running!
+[2025-08-28T07:50:30.661Z] INFO: 🚀 Starting bot...
+[2025-08-28T07:50:30.748Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T07:51:48.314Z] INFO: ✅ Bot is running!
+[2025-08-28T07:51:52.816Z] INFO: 🚀 Starting bot...
+[2025-08-28T07:51:52.908Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T07:52:10.972Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T11:04:18.192Z] INFO: 🚀 Starting bot...
+[2025-08-28T11:04:18.304Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T11:04:25.672Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:04:30.973Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:04:41.472Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:04:56.339Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:05:47.176Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T11:05:52.924Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:07:19.738Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T11:07:23.338Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T11:07:23.356Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-28T11:07:33.687Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T11:07:33.694Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-28T11:07:33.886Z] ERROR: All users error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-28T11:10:54.438Z] ERROR: Callback handler error: 400: Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+[2025-08-28T11:35:39.417Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T11:35:44.444Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:35:46.843Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:39:46.065Z] INFO: 🚀 Starting bot...
+[2025-08-28T11:39:46.158Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T11:39:47.186Z] ERROR: ❌ Failed to start bot 409: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+[2025-08-28T11:40:00.544Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T11:40:02.368Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:40:04.182Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T11:40:05.023Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T12:41:53.050Z] INFO: 🚀 Starting bot...
+[2025-08-28T12:41:53.084Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T12:42:59.839Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T12:43:01.587Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T12:43:03.338Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T12:43:04.277Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T12:43:06.271Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T12:43:06.380Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T12:43:20.759Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T12:43:21.051Z] ERROR: Movie handler error: 400: Bad Request: wrong file identifier/HTTP URL specified
+[2025-08-28T13:04:48.234Z] INFO: ✅ Bot is running!
+[2025-08-28T13:04:51.363Z] INFO: 🚀 Starting bot...
+[2025-08-28T13:04:51.457Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T13:05:01.237Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T13:05:02.773Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:05.273Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:06.829Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:07.481Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T13:05:07.641Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:08.625Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:08.993Z] WARN: Unknown callback query: new
+[2025-08-28T13:05:09.264Z] WARN: Unknown callback query: top
+[2025-08-28T13:05:09.717Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:09.986Z] WARN: Unknown callback query: random
+[2025-08-28T13:05:14.719Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T13:05:15.320Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T13:23:41.437Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T13:24:24.573Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T13:27:13.393Z] INFO: ✅ Bot is running!
+[2025-08-28T19:02:42.675Z] INFO: 🚀 Starting bot...
+[2025-08-28T19:02:42.770Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:03:05.618Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T19:03:10.188Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T19:03:14.182Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T19:03:18.503Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T19:03:21.346Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T19:03:23.373Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:03:23.695Z] ERROR: Movie handler error: 400: Bad Request: wrong file identifier/HTTP URL specified
+[2025-08-28T19:03:30.943Z] INFO: ✅ Bot is running!
+[2025-08-28T19:03:36.792Z] INFO: 🚀 Starting bot...
+[2025-08-28T19:03:36.880Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:03:47.659Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T19:03:49.771Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:03:50.090Z] ERROR: Movie handler error: 400: Bad Request: wrong file identifier/HTTP URL specified
+[2025-08-28T19:34:19.024Z] INFO: 🚀 Starting bot...
+[2025-08-28T19:34:19.112Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:34:28.894Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-28T19:34:30.604Z] ERROR: Callback handler error: 400: Bad Request: there is no text in the message to edit
+[2025-08-28T19:34:51.406Z] INFO: ✅ Bot is running!
+[2025-08-28T19:37:03.262Z] INFO: 🚀 Starting bot...
+[2025-08-28T19:37:03.352Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-28T19:37:11.389Z] ERROR: Middleware error:
+[2025-08-30T11:59:11.052Z] INFO: 🚀 Starting bot...
+[2025-08-30T11:59:11.143Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-30T11:59:20.651Z] INFO: User started bot: 6987017088 - Dιor_Sнєιкн
+[2025-08-30T11:59:38.852Z] INFO: Admin panel accessed by: 6987017088 - Dιor_Sнєιкн
+[2025-08-30T11:59:42.066Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-30T11:59:42.081Z] ERROR: Error getting top users: column "u.id" must appear in the GROUP BY clause or be used in an aggregate function
+[2025-08-30T12:00:04.126Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-30T12:00:04.421Z] INFO: Broadcast session started by admin 6987017088 for all (3 recipients)
+[2025-08-30T12:00:15.788Z] INFO: ✅ Connected to PostgreSQL
+[2025-08-30T12:00:16.158Z] WARN: Failed to send message to user 1404006656:
+[2025-08-30T12:00:16.723Z] WARN: Failed to send message to user 7450319175:
+[2025-08-30T12:00:17.091Z] INFO: Broadcast failed users:
+[2025-08-30T12:00:17.525Z] INFO: Broadcast completed by admin 6987017088: 1/3 sent
+[2025-08-30T12:03:35.191Z] INFO: ✅ Bot is running!
